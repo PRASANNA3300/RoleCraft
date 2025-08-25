@@ -1,0 +1,6 @@
+@RoleMenuAPI.API_HostAddress = http://localhost:5014
+
+GET {{RoleMenuAPI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
